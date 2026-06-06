@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Kommunitea",
+    "slug": "kommunitea",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "kommunitea",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kommunitea.app"
+    },
+    "android": {
+      "package": "com.kommunitea.app"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Kommunitea needs access to your photos so you can add images to your posts."
+        }
+      ]
+    ],
+    "extra": {
+      "apiUrl": "https://kommunitea-production.up.railway.app/api"
+    }
+  }
+}
